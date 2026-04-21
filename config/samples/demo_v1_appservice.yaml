@@ -1,0 +1,11 @@
+apiVersion: demo.my.domain/v1
+kind: AppService
+metadata:
+  labels:
+    app.kubernetes.io/name: kubebuilderdemo01
+    app.kubernetes.io/managed-by: kustomize
+  name: appservice-sample
+spec:
+  image: nginx:1.25
+  replicas: 2
+  port: 8080
